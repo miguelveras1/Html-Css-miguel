@@ -1,0 +1,17 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+a:visited{
+    color: darkred;
+}
+a:hover{
+    text-decoration: underline;
+    color: royalblue;
+}
+a:active{
+    color: yellow;
+}
